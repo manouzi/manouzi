@@ -20,10 +20,12 @@ Les factures et les ventes en trop s'essaient directement dans le navigateur : [
 | Dépôt | Ce qu'on y trouve | Avec |
 |:--|:--|:--|
 | **[data-factory](https://github.com/manouzi/data-factory)** | Une entreprise de distribution simulée, son entrepôt dbt et [l'enquête sur un bouchon qui se déplace](https://github.com/manouzi/data-factory/tree/main/analyses/bouchon). [Modèles dbt](https://manouzi.dev/data-factory/dbt/) | dbt, SQL, DuckDB, Python |
+| **[architecture-verifiee](https://github.com/manouzi/architecture-verifiee)** | Une plateforme de données dont le schéma est comparé au système réel, et dont les pannes sont prédites avant d'être provoquées. [Voir le schéma](https://manouzi.dev/architecture-verifiee/) | Kafka, Iceberg, dbt, Python |
 | **[comparer-factures](https://github.com/manouzi/comparer-factures)** | Comparer deux exports de factures pièce par pièce avant une migration. [Essayer](https://manouzi.dev/projets/mirror/essayer/) | Python, SQL, DuckDB |
 | **[enquete-ventes](https://github.com/manouzi/enquete-ventes)** | Trouver pourquoi le rapport affiche 600 € de trop, puis corriger le chargement. [Essayer](https://manouzi.dev/projets/blackout/essayer/) | Python, SQLite |
 | **[data-project-template](https://github.com/manouzi/data-project-template)** | Mon point de départ pour un projet data, du cadrage au rapport publié. [Voir](https://manouzi.github.io/data-project-template/) | dlt, DuckDB, dbt, Quarto |
 | **[data-arena](https://github.com/manouzi/data-arena)** | Des enquêtes en SQL dans des entreprises simulées, où la bonne réponse est connue. [Voir](https://manouzi.dev/data-arena/) | Python, DuckDB, FastAPI |
 | **[decision-lab](https://github.com/manouzi/decision-lab)** | Un atelier pour poser une décision, simuler la suite et vérifier ses prévisions. [Voir](https://manouzi.dev/decision-lab/) | Python, SciPy, NetworkX |
+| **[invisible](https://github.com/manouzi/invisible)** | Un musée de 21 simulations pour comprendre un bouchon, une file d'attente ou un hasard trompeur. [Visiter](https://manouzi.dev/invisible/) | JavaScript, Python |
 
-<sub>Les entreprises et les données de ces projets sont fictives, sauf les comptages de vélos, publiés par la Ville de Paris.</sub>
+<sub>Les entreprises et les données de ces projets sont fictives, sauf les comptages de vélos, publiés par la Ville de Paris, et les mesures de l'architecture, relevées sur la plateforme elle-même.</sub>
