@@ -19,7 +19,7 @@ Les factures et les ventes en trop s'essaient directement dans le navigateur : [
 
 | Dépôt | Ce qu'on y trouve | Avec |
 |:--|:--|:--|
-| **[data-factory](https://github.com/manouzi/data-factory)** | Une entreprise de distribution fictive, simulée heure par heure, et son entrepôt de données : 53 modèles [dbt](https://github.com/manouzi/data-factory/tree/main/sql), du brut aux indicateurs. [Voir](https://manouzi.dev/data-factory/) | dbt, SQL, DuckDB, Python |
+| **[data-factory](https://github.com/manouzi/data-factory)** | Une entreprise de distribution simulée, son entrepôt dbt et [l'enquête sur un bouchon qui se déplace](https://github.com/manouzi/data-factory/tree/main/analyses/bouchon). [Modèles dbt](https://manouzi.dev/data-factory/dbt/) | dbt, SQL, DuckDB, Python |
 | **[comparer-factures](https://github.com/manouzi/comparer-factures)** | Comparer deux exports de factures pièce par pièce avant une migration. [Essayer](https://manouzi.dev/projets/mirror/essayer/) | Python, SQL, DuckDB |
 | **[enquete-ventes](https://github.com/manouzi/enquete-ventes)** | Trouver pourquoi le rapport affiche 600 € de trop, puis corriger le chargement. [Essayer](https://manouzi.dev/projets/blackout/essayer/) | Python, SQLite |
 | **[data-project-template](https://github.com/manouzi/data-project-template)** | Mon point de départ pour un projet data, du cadrage au rapport publié. [Voir](https://manouzi.github.io/data-project-template/) | dlt, DuckDB, dbt, Quarto |
